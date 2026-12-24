@@ -1,37 +1,94 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<meta name="description" content="Get help with prayer times, Qibla, reminders and privacy on iPhone, iPad, Mac and Apple Watch.">
-<title>Support · Salah</title>
-<link rel="canonical" href="https://salah.614a.com/">
-<link rel="icon" href="salah.png">
-<link rel="stylesheet" href="support.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092e30">
+  <meta name="referrer" content="no-referrer">
+  <title>Salah · Prayer times and Qibla</title>
+  <meta name="description" content="Salah brings offline prayer times, reminders, and Qibla to iPhone, iPad, Mac, and Apple Watch. Find support and privacy information here.">
+  <link rel="canonical" href="https://salah.614a.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23092e30'/%3E%3Cpath fill='%23ffda91' d='m24 5 5 8 9-3-3 9 8 5-8 5 3 9-9-3-5 8-5-8-9 3 3-9-8-5 8-5-3-9 9 3z'/%3E%3C/svg%3E">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      color: #fff9e9;
+      background: #092e30;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+    .page {
+      position: relative;
+      isolation: isolate;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      padding: 0 max(7vw, (100vw - 81rem) / 2);
+      overflow: hidden;
+    }
+    .page::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: url("dusk.svg") right bottom / 100% min(62.5vw, 100%) no-repeat;
+    }
+    header, a, .brand { display: flex; align-items: center }
+    header { justify-content: space-between; padding: clamp(1.5rem, 5vh, 3.8rem) 0 }
+    .brand {
+      gap: .25em;
+      font: 700 2rem/1 Arial, sans-serif;
+      letter-spacing: -.075em;
+    }
+    .brand svg { align-self: center; height: .44em; width: .44em; margin-top: -.55em; fill: #ffda91 }
+    a {
+      color: inherit;
+      text-decoration: none;
+      gap: .55rem;
+      font-size: .975rem;
+      font-weight: 550;
+      width: fit-content;
+      min-height: 2.75rem;
+    }
+    header a:hover { text-decoration: underline; text-underline-offset: .3em }
+    a:focus-visible { outline: 3px solid #ffda91; outline-offset: 6px }
+    a svg { flex-shrink: 0; width: 1.1em; height: 1.1em }
+    main { margin: auto 0; padding: 2rem 0 15vh; width: 45% }
+    h1 { font: 400 clamp(5.5rem, 9vw, 9rem)/1 Georgia, serif; letter-spacing: -.052em; margin: 0 0 1.25rem -.035em }
+    p { margin: 0 0 2rem; max-width: 22em; font-size: clamp(1.15rem, 1.6vw, 1.5rem); line-height: 1.52; text-wrap: pretty; color: #e1eee7 }
+    main a { background: #ffda91; color: #0a312f; padding: .88rem 1.4rem; gap: 1.15rem; border-radius: 2rem; font-size: 1.025rem; font-weight: 640 }
+    main a:hover { background: #ffedc6 }
+    @media (max-aspect-ratio: 6/5) {
+      .page::before { background-size: 125vw 78.125vw; background-position: 98% bottom }
+      main { width: 60%; padding: 2rem 0 39vw }
+    }
+    @media (max-width: 42rem) {
+      .page::before { background-size: 178vw 111.25vw; background-position: 92% bottom }
+      .brand { font-size: 1.68rem }
+      header { padding: 1.25rem 0 }
+      header a { font-size: .9rem }
+      main { width: 100%; padding: 1.8rem 0 87vw }
+      h1 { font-size: clamp(4.5rem, 18vw, 6rem); margin-bottom: .85rem }
+      p { font-size: 1.12rem; margin-bottom: 1.5rem; max-width: 19em }
+    }
+  </style>
 </head>
 <body>
-<header>
-<a class="brand" href="index.html"><img width="42" height="42" alt="" src="salah.png">Salah</a>
-<nav aria-label="Main"><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
-</header>
-<main>
-<section class="intro">
-<h1>Salah support</h1>
-<p>Need help or found a bug? Tell us what happened, which device you use and your system and Salah versions.</p>
-<a class="contact" href="mailto:salah.support@614a.com">salah.support@614a.com<span aria-hidden="true">↗</span></a>
-<p class="note">Please leave out private locations, prayer details and payment information.</p>
-</section>
-<h2>Common questions</h2>
-<details><summary>Can I use Salah without location access?</summary><p>Yes. Select “Choose my city” to search offline. You can also enter coordinates and a time zone.</p></details>
-<details><summary>Why are my prayer times different?</summary><p>Check your place and time zone first. Salah starts with a regional Sunni method unless you have saved settings. Open Settings → Calculation to change your tradition, compare methods or adjust times to match your local masjid. Community dates can differ from calculated calendar dates.</p></details>
-<details><summary>How do I save a location?</summary><p>Tap the city in Today on iPhone or click it in Glance on Mac. Choose “Save current location…”, give it a name and save. Select a saved place to keep times fixed there. Choose Automatic to follow GPS again.</p></details>
-<details><summary>Why does Qibla ask for location when I chose a city?</summary><p>On supported devices, Qibla uses the compass to point from your current position. Your saved timetable stays the same. If you decline access, use the bearing for your chosen city and align the dial manually.</p></details>
-<details><summary>Why did a reminder stop?</summary><p>Open Salah to refresh upcoming reminders. Check the place, then open Reminders on iPhone or Notifications on Mac. Each device has its own reminder settings. Check system notification permissions, Focus and, on iPhone, alarm permission.</p></details>
-<details><summary>How do my devices stay in sync?</summary><p>New installations sync prayer settings, saved places and your active location automatically where supported. Use the same Apple Account with iCloud Drive and iCloud Keychain on iPhone and Mac. Apple Watch syncs through its paired iPhone. You can turn off “Sync across devices” in Settings.</p></details>
-<details><summary>How do I manage my data?</summary><p>Open Privacy &amp; Sync on iPhone or Apple Watch, or General on Mac. Local and iCloud copies have separate deletion controls. Read the <a href="privacy.html">privacy policy</a> for details.</p></details>
-<details><summary>Do I need to pay?</summary><p>Every feature is free. About Salah on iPhone, iPad and Mac offers optional one-time tips to help cover the annual Apple Developer Program fee. Tips never renew. Apple handles billing and <a href="https://reportaproblem.apple.com/">refund requests</a>.</p></details>
-</main>
-<footer><span>Salah · 614a.com</span><a href="mailto:salah.support@614a.com">salah.support@614a.com</a></footer>
+  <div class="page">
+    <header>
+      <a class="brand" href="https://614a.com/" aria-label="614a home">614a<svg aria-hidden="true" viewBox="0 0 38 38"><path d="m19 0 5 8 9-3-3 9 8 5-8 5 3 9-9-3-5 8-5-8-9 3 3-9-8-5 8-5-3-9 9 3z"/></svg></a>
+      <a href="privacy.html" aria-label="Salah privacy policy">Privacy policy
+        <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16 16 4 M5 4h11v11"/></svg>
+      </a>
+    </header>
+    <main>
+      <h1>Salah</h1>
+      <p>Offline prayer times, reminders, and Qibla for iPhone, iPad, Mac, and Apple&nbsp;Watch.</p>
+      <a href="support/">Salah support
+        <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10h15m-7-7 7 7-7 7"/></svg>
+      </a>
+    </main>
+  </div>
 </body>
 </html>
