@@ -1,0 +1,55 @@
+name: Report a bug
+description: Help us reproduce a problem with Salah.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [check existing issues](https://github.com/pinwale/salah.614a.com/issues) first.
+        **Reports are public.** Use a sample city and date. Leave out your location, prayer history, account and payment details, and contact information. Crop or redact screenshots before attaching them.
+        For private questions, [contact Salah support](https://salah.614a.com/support/#email).
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did this happen?
+      multiple: true
+      options:
+        - iPhone
+        - iPad
+        - Mac
+        - Apple Watch
+        - Website
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Device, system version and Salah version
+      description: Include the build number from About Salah if available. For a website issue, include the browser instead.
+      placeholder: "iPhone 16, iOS 26.1, Salah 1.0 (build 1)"
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Start with the screen you opened. Include the settings that matter and how often this happens.
+      placeholder: |
+        1. Choose London as a sample city.
+        2. Open Calendar and select a date.
+        3. Switch to the Hijri calendar.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+      description: Include the exact error message if it contains no personal information.
+      placeholder: |
+        I saw …
+        I expected …
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else that might help?
+      description: For prayer times, include a sample date, time zone, calculation method and adjustments. For missed reminders, include the reminder type, notification permissions and Focus settings.

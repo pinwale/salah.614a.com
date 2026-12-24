@@ -1,0 +1,21 @@
+name: Suggest a feature
+description: Tell us what you want to do in Salah.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Check existing issues](https://github.com/pinwale/salah.614a.com/issues) before posting.
+        **Requests are public.** Use fictional examples and leave out personal details, locations and prayer history.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to do?
+      description: Which device do you use, and what is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How could Salah help?
+      description: Describe an example or any workaround you use now.
