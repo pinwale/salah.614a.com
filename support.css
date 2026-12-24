@@ -1,0 +1,66 @@
+:root {
+  color-scheme: light dark;
+  --page: #fbfaf5;
+  --ink: #143d32;
+  --copy: #42554e;
+  --rule: #d7dfd6;
+  --action: #124a3a;
+  --button: #fffdf4;
+  --focus: #a56a14;
+  --link: #126552;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0d211c;
+    --ink: #fff9ea;
+    --copy: #c3d4cc;
+    --rule: #355248;
+    --action: #e5c17d;
+    --button: #102f27;
+    --focus: #ffdb86;
+    --link: #99dcc1;
+  }
+}
+body {
+  max-width: 44rem; padding: 0 6vw 2rem; margin: auto;
+  color: var(--copy); background: var(--page);
+  font: 1.065rem/1.65 system-ui, sans-serif;
+}
+header, nav, .brand, .contact, footer {display: flex; align-items: center}
+header, footer {justify-content: space-between; flex-wrap: wrap; gap: 1rem}
+header {border-bottom: 1px solid var(--rule); padding: 1.25rem 0}
+a {color: var(--link); text-underline-offset: .2em; overflow-wrap: anywhere}
+a:focus-visible, summary:focus-visible {outline: 3px solid var(--focus); outline-offset: 4px}
+header a {color: var(--ink); text-decoration: none}
+.brand {gap: .7rem; font: 1.7rem Georgia, serif}
+.brand img {border-radius: 23%}
+nav {gap: clamp(1rem, 5vw, 2rem); font-size: .95rem}
+nav a {padding: .55rem 0}
+nav a:hover, nav a[aria-current] {text-decoration: underline; text-underline-offset: .5em}
+h1, h2, summary {color: var(--ink)}
+h1 {font: 500 clamp(2.5rem, 8vw, 4rem)/1.05 Georgia, serif; letter-spacing: -.045em; margin: clamp(2.5rem, 8vw, 4.5rem) 0 1.1rem}
+h2 {font-size: 1.25rem; letter-spacing: -.02em; line-height: 1.25; margin: 2.5rem 0 .8rem}
+p {margin: .65rem 0}
+.intro {max-width: 36rem}
+.contact {
+  display: inline-flex; box-sizing: border-box; max-width: 100%; padding: .75rem 1.2rem; border-radius: .7rem;
+  margin: .8rem 0 .15rem; gap: 1.1rem; align-items: baseline; font-weight: 600;
+  color: var(--button); background: var(--action); text-decoration: none;
+}
+.contact:hover {text-decoration: underline}
+.note, footer {font-size: .92rem}
+details {border-top: 1px solid var(--rule)}
+summary {display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; list-style: none; cursor: pointer; padding: 1.1rem 0; line-height: 1.45; font-weight: 550}
+summary::-webkit-details-marker {display: none}
+summary::after {
+  content: ''; flex: 0 0 .8rem; height: .8rem; color: var(--link);
+  background: linear-gradient(currentColor 0 0) center / 100% 2px no-repeat,
+              linear-gradient(currentColor 0 0) center / 2px 100% no-repeat;
+}
+details[open] summary::after {background-size: 100% 2px, 0 0}
+@media (forced-colors: active) {
+  summary {display: list-item; list-style: revert; list-style-position: inside}
+  summary::after {display: none}
+}
+details p {margin: -.15rem 2rem 1.35rem 0}
+footer {margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--rule)}
